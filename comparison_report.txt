@@ -1,0 +1,33 @@
+======================================================================
+  MEDICINAL PLANT DETECTION - MODEL COMPARISON REPORT
+  Generated: 2026-03-29 12:41:35
+======================================================================
+
+Dataset: C:\Users\parag\Downloads\sample project\Medicinal plant dataset
+Classes: 40
+Train samples: 4756 | Val samples: 1189
+Image Size: 224x224 | Batch Size: 8
+Epochs: 10 (feature extraction) + 5 (fine-tuning)
+
+----------------------------------------------------------------------
+Model            |   Accuracy |  Precision |     Recall |   F1-Score |       Time
+----------------------------------------------------------------------
+MobileNetV2      |     0.9218 |     0.9257 |     0.9218 |     0.9198 |      0.0s
+EfficientNetB0   |     0.9386 |     0.9414 |     0.9386 |     0.9381 |   1854.0s
+----------------------------------------------------------------------
+
+★ BEST MODEL: EfficientNetB0
+  F1-Score: 0.9381
+  Accuracy: 0.9386
+
+STABILITY ANALYSIS:
+  MobileNetV2:
+    Stability (σ): 0.0059
+    Convergence: Epoch 1
+    Peak Val Accuracy: 0.9285
+
+  EfficientNetB0:
+    Stability (σ): 0.0280
+    Convergence: Epoch 1
+    Peak Val Accuracy: 0.9588
+

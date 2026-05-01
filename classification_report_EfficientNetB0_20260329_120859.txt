@@ -1,0 +1,49 @@
+Classification Report - EfficientNetB0
+==================================================
+
+               precision    recall  f1-score   support
+
+     Aloevera       1.00      0.89      0.94        28
+         Amla       0.96      0.96      0.96        24
+ Amruta_Balli       0.94      0.76      0.84        21
+        Arali       0.96      1.00      0.98        27
+       Ashoka       0.97      1.00      0.98        28
+  Ashwagandha       0.94      0.97      0.95        30
+      Avacado       1.00      0.97      0.98        32
+       Bamboo       0.97      1.00      0.98        29
+       Basale       0.83      0.89      0.86        28
+        Betel       0.94      0.94      0.94        17
+    Betel_Nut       1.00      1.00      1.00        24
+       Brahmi       0.94      1.00      0.97        32
+       Castor       1.00      0.97      0.98        33
+   Curry_Leaf       1.00      0.84      0.91        38
+   Doddapatre       0.97      1.00      0.98        30
+         Ekka       1.00      0.95      0.98        22
+       Ganike       0.77      0.94      0.85        18
+        Gauva       0.97      0.97      0.97        30
+     Geranium       0.97      1.00      0.99        35
+        Henna       0.96      0.77      0.86        35
+     Hibiscus       0.94      0.79      0.86        38
+        Honge       0.88      0.94      0.91        32
+      Insulin       0.93      0.97      0.95        38
+      Jasmine       0.97      0.86      0.92        44
+        Lemon       0.89      0.96      0.93        26
+  Lemon_grass       0.97      1.00      0.98        29
+        Mango       0.82      0.95      0.88        19
+         Mint       0.94      0.97      0.96        34
+     Nagadali       0.93      0.84      0.89        32
+         Neem       0.91      1.00      0.95        21
+ Nithyapushpa       1.00      1.00      1.00        30
+        Nooni       0.94      0.91      0.92        33
+      Pappaya       0.83      0.97      0.89        30
+       Pepper       0.92      1.00      0.96        24
+  Pomegranate       0.97      1.00      0.99        34
+Raktachandini       0.97      0.97      0.97        38
+         Rose       0.94      0.86      0.90        36
+       Sapota       0.97      1.00      0.99        33
+       Tulasi       0.79      0.82      0.81        28
+   Wood_sorel       0.88      1.00      0.94        29
+
+     accuracy                           0.94      1189
+    macro avg       0.94      0.94      0.94      1189
+ weighted avg       0.94      0.94      0.94      1189

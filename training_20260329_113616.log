@@ -1,0 +1,164 @@
+2026-03-29 11:36:16,646 | INFO | ============================================================
+2026-03-29 11:36:16,646 | INFO |   MEDICINAL PLANT LEAF DETECTION - TRAINING PIPELINE
+2026-03-29 11:36:16,649 | INFO |   Models: MobileNetV2 vs EfficientNetB0
+2026-03-29 11:36:16,649 | INFO |   Started: 2026-03-29 11:36:16
+2026-03-29 11:36:16,649 | INFO | ============================================================
+2026-03-29 11:36:17,650 | INFO | System Check: CPU=7.7% | RAM=67.7% (5.3GB free)
+2026-03-29 11:36:17,654 | INFO | ============================================================
+2026-03-29 11:36:17,654 | INFO | DATA PIPELINE: Loading & Preparing Dataset
+2026-03-29 11:36:17,654 | INFO | ============================================================
+2026-03-29 11:36:17,687 | INFO | Total images: 5945 across 40 classes
+2026-03-29 11:36:17,689 | INFO |   Aloevera            : 164 images
+2026-03-29 11:36:17,689 | INFO |   Amla                : 146 images
+2026-03-29 11:36:17,689 | INFO |   Amruta_Balli        : 146 images
+2026-03-29 11:36:17,689 | INFO |   Arali               : 146 images
+2026-03-29 11:36:17,689 | INFO |   Ashoka              : 146 images
+2026-03-29 11:36:17,689 | INFO |   Ashwagandha         : 146 images
+2026-03-29 11:36:17,690 | INFO |   Avacado             : 146 images
+2026-03-29 11:36:17,690 | INFO |   Bamboo              : 146 images
+2026-03-29 11:36:17,690 | INFO |   Basale              : 146 images
+2026-03-29 11:36:17,690 | INFO |   Betel               : 151 images
+2026-03-29 11:36:17,690 | INFO |   Betel_Nut           : 146 images
+2026-03-29 11:36:17,690 | INFO |   Brahmi              : 146 images
+2026-03-29 11:36:17,690 | INFO |   Castor              : 160 images
+2026-03-29 11:36:17,690 | INFO |   Curry_Leaf          : 146 images
+2026-03-29 11:36:17,690 | INFO |   Doddapatre          : 146 images
+2026-03-29 11:36:17,690 | INFO |   Ekka                : 146 images
+2026-03-29 11:36:17,691 | INFO |   Ganike              : 115 images
+2026-03-29 11:36:17,691 | INFO |   Gauva               : 146 images
+2026-03-29 11:36:17,691 | INFO |   Geranium            : 146 images
+2026-03-29 11:36:17,691 | INFO |   Henna               : 150 images
+2026-03-29 11:36:17,691 | INFO |   Hibiscus            : 165 images
+2026-03-29 11:36:17,691 | INFO |   Honge               : 146 images
+2026-03-29 11:36:17,691 | INFO |   Insulin             : 146 images
+2026-03-29 11:36:17,691 | INFO |   Jasmine             : 187 images
+2026-03-29 11:36:17,691 | INFO |   Lemon               : 146 images
+2026-03-29 11:36:17,692 | INFO |   Lemon_grass         : 146 images
+2026-03-29 11:36:17,692 | INFO |   Mango               : 146 images
+2026-03-29 11:36:17,692 | INFO |   Mint                : 153 images
+2026-03-29 11:36:17,692 | INFO |   Nagadali            : 152 images
+2026-03-29 11:36:17,692 | INFO |   Neem                : 146 images
+2026-03-29 11:36:17,692 | INFO |   Nithyapushpa        : 146 images
+2026-03-29 11:36:17,692 | INFO |   Nooni               : 146 images
+2026-03-29 11:36:17,692 | INFO |   Pappaya             : 146 images
+2026-03-29 11:36:17,692 | INFO |   Pepper              : 146 images
+2026-03-29 11:36:17,692 | INFO |   Pomegranate         : 146 images
+2026-03-29 11:36:17,692 | INFO |   Raktachandini       : 146 images
+2026-03-29 11:36:17,692 | INFO |   Rose                : 168 images
+2026-03-29 11:36:17,692 | INFO |   Sapota              : 146 images
+2026-03-29 11:36:17,693 | INFO |   Tulasi              : 146 images
+2026-03-29 11:36:17,693 | INFO |   Wood_sorel          : 146 images
+2026-03-29 11:36:17,696 | INFO | Train: 4756 | Val: 1189
+2026-03-29 11:36:18,072 | INFO | Data pipeline ready.
+
+2026-03-29 11:36:18,079 | INFO | Class indices saved: C:\Users\parag\Downloads\sample project\models\class_indices_20260329_113616.pkl
+2026-03-29 11:36:18,079 | INFO | 
+############################################################
+2026-03-29 11:36:18,080 | INFO | # PHASE: Building & Training MobileNetV2
+2026-03-29 11:36:18,080 | INFO | ############################################################
+
+2026-03-29 11:36:19,363 | INFO |   Total parameters: 3,060,584
+2026-03-29 11:36:19,363 | INFO | ============================================================
+2026-03-29 11:36:19,365 | INFO | TRAINING: MobileNetV2 (SAFE MODE)
+2026-03-29 11:36:19,365 | INFO |   Batch Size: 8 | Epochs: 10
+2026-03-29 11:36:19,365 | INFO |   Optimizer: Adam | Loss: categorical_crossentropy
+2026-03-29 11:36:19,365 | INFO | ============================================================
+2026-03-29 11:36:19,366 | INFO | 
+Phase 1: Feature Extraction (10 epochs, lr=0.001)
+2026-03-29 11:37:40,372 | INFO |   [SAVED] Epoch 1: train_acc=0.4836 | val_acc=0.8074 | train_loss=2.0746 | val_loss=0.8215
+2026-03-29 11:38:50,997 | INFO |   [SAVED] Epoch 2: train_acc=0.7027 | val_acc=0.8352 | train_loss=1.1964 | val_loss=0.6862
+2026-03-29 11:40:02,279 | INFO |   [SAVED] Epoch 3: train_acc=0.7641 | val_acc=0.8503 | train_loss=0.9702 | val_loss=0.6584
+2026-03-29 11:41:25,502 | INFO |   [SAVED] Epoch 4: train_acc=0.8135 | val_acc=0.8696 | train_loss=0.8286 | val_loss=0.6254
+2026-03-29 11:42:45,602 | INFO |   [SAVED] Epoch 5: train_acc=0.8402 | val_acc=0.8764 | train_loss=0.7759 | val_loss=0.6258
+2026-03-29 11:43:56,810 | INFO |   [SAVED] Epoch 6: train_acc=0.8522 | val_acc=0.8890 | train_loss=0.7405 | val_loss=0.6542
+2026-03-29 11:45:07,861 | INFO |   [SAVED] Epoch 7: train_acc=0.9106 | val_acc=0.9108 | train_loss=0.5560 | val_loss=0.5748
+2026-03-29 11:46:17,815 | INFO |   [SAVED] Epoch 8: train_acc=0.9327 | val_acc=0.9251 | train_loss=0.4726 | val_loss=0.5578
+2026-03-29 11:47:29,376 | INFO |   [SAVED] Epoch 9: train_acc=0.9401 | val_acc=0.9176 | train_loss=0.4650 | val_loss=0.5819
+2026-03-29 11:48:44,091 | INFO |   [SAVED] Epoch 10: train_acc=0.9510 | val_acc=0.9285 | train_loss=0.4358 | val_loss=0.5597
+2026-03-29 11:48:44,196 | INFO | Phase 1 completed in 744.8s
+2026-03-29 11:48:44,196 | INFO | 
+Phase 2: Fine-Tuning (5 extra epochs, lr=1e-05)
+2026-03-29 11:48:44,203 | INFO |   Unfrozen 62/154 base layers
+2026-03-29 11:50:51,912 | INFO |   [SAVED] Epoch 1: train_acc=0.6575 | val_acc=0.9041 | train_loss=1.6076 | val_loss=0.6759
+2026-03-29 11:52:39,836 | INFO |   [SAVED] Epoch 2: train_acc=0.7576 | val_acc=0.9167 | train_loss=1.1220 | val_loss=0.6063
+2026-03-29 11:54:28,086 | INFO |   [SAVED] Epoch 3: train_acc=0.8146 | val_acc=0.9125 | train_loss=0.8949 | val_loss=0.6032
+2026-03-29 11:56:15,741 | INFO |   [SAVED] Epoch 4: train_acc=0.8528 | val_acc=0.9159 | train_loss=0.7673 | val_loss=0.5782
+2026-03-29 11:58:08,724 | INFO |   [SAVED] Epoch 5: train_acc=0.8709 | val_acc=0.9218 | train_loss=0.6872 | val_loss=0.5627
+2026-03-29 11:58:08,823 | INFO | Phase 2 completed in 564.6s
+2026-03-29 11:58:08,823 | INFO | Total training time for MobileNetV2: 1309.4s
+
+2026-03-29 11:58:09,517 | INFO | Final model saved (.keras): C:\Users\parag\Downloads\sample project\models\final_MobileNetV2_20260329_113616.keras
+2026-03-29 11:58:09,897 | INFO | Final model saved (.h5): C:\Users\parag\Downloads\sample project\models\final_MobileNetV2_20260329_113616.h5
+2026-03-29 11:58:09,898 | INFO | ============================================================
+2026-03-29 11:58:09,898 | INFO | EVALUATION: MobileNetV2
+2026-03-29 11:58:09,898 | INFO | ============================================================
+2026-03-29 11:58:39,984 | INFO |   Accuracy:  0.9218
+2026-03-29 11:58:39,984 | INFO |   Precision: 0.9257
+2026-03-29 11:58:39,984 | INFO |   Recall:    0.9218
+2026-03-29 11:58:39,984 | INFO |   F1 Score:  0.9198
+2026-03-29 11:58:39,984 | INFO |   Val Loss:  0.5627
+2026-03-29 11:58:39,997 | INFO | 
+Classification Report:
+               precision    recall  f1-score   support
+
+     Aloevera       1.00      0.93      0.96        28
+         Amla       0.96      1.00      0.98        24
+ Amruta_Balli       0.80      0.76      0.78        21
+        Arali       0.93      0.96      0.95        27
+       Ashoka       1.00      1.00      1.00        28
+  Ashwagandha       0.83      1.00      0.91        30
+      Avacado       0.91      0.91      0.91        32
+       Bamboo       0.97      0.97      0.97        29
+       Basale       0.90      0.93      0.91        28
+        Betel       0.81      1.00      0.89        17
+    Betel_Nut       0.96      1.00      0.98        24
+       Brahmi       0.88      0.91      0.89        32
+       Castor       0.92      1.00      0.96        33
+   Curry_Leaf       0.90      0.92      0.91        38
+   Doddapatre       1.00      0.90      0.95        30
+         Ekka       0.87      0.91      0.89        22
+       Ganike       0.89      0.89      0.89        18
+        Gauva       1.00      0.93      0.97        30
+     Geranium       0.89      0.97      0.93        35
+        Henna       1.00      0.51      0.68        35
+     Hibiscus       0.92      0.95      0.94        38
+        Honge       0.97      0.88      0.92        32
+      Insulin       0.93      0.97      0.95        38
+      Jasmine       0.97      0.75      0.85        44
+        Lemon       0.86      0.96      0.91        26
+  Lemon_grass       0.94      1.00      0.97        29
+        Mango       0.81      0.89      0.85        19
+         Mint       0.94      0.94      0.94        34
+     Nagadali       0.94      0.94      0.94        32
+         Neem       0.88      1.00      0.93        21
+ Nithyapushpa       0.91      0.97      0.94        30
+        Nooni       0.90      0.85      0.88        33
+      Pappaya       1.00      0.97      0.98        30
+       Pepper       1.00      1.00      1.00        24
+  Pomegranate       0.94      0.97      0.96        34
+Raktachandini       0.97      0.89      0.93        38
+         Rose       0.91      0.89      0.90        36
+       Sapota       0.97      0.97      0.97        33
+       Tulasi       0.81      0.89      0.85        28
+   Wood_sorel       0.88      0.97      0.92        29
+
+     accuracy                           0.92      1189
+    macro avg       0.92      0.93      0.92      1189
+ weighted avg       0.93      0.92      0.92      1189
+
+2026-03-29 11:58:39,999 | INFO | Report saved: C:\Users\parag\Downloads\sample project\logs\classification_report_MobileNetV2_20260329_113616.txt
+2026-03-29 11:58:47,260 | INFO | Confusion matrix saved: C:\Users\parag\Downloads\sample project\outputs\graphs\confusion_matrix_MobileNetV2_20260329_113616.png
+2026-03-29 11:58:47,987 | INFO | Training history plot saved: C:\Users\parag\Downloads\sample project\outputs\graphs\training_history_MobileNetV2_20260329_113616.png
+2026-03-29 11:58:47,989 | INFO | Training history saved: C:\Users\parag\Downloads\sample project\training_history_mobilenetv2.json
+2026-03-29 11:58:47,989 | INFO | 
+============================================================
+2026-03-29 11:58:47,989 | INFO |   COMPLETED: MobileNetV2 — Accuracy: 0.9218 | F1: 0.9198
+2026-03-29 11:58:47,989 | INFO | ============================================================
+
+2026-03-29 11:58:51,479 | INFO | GPU memory cleared. Ready for next model.
+
+2026-03-29 11:58:51,479 | INFO | 
+############################################################
+2026-03-29 11:58:51,479 | INFO | # PHASE: Building & Training EfficientNetB0
+2026-03-29 11:58:51,479 | INFO | ############################################################
+

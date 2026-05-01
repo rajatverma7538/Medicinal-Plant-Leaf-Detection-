@@ -1,0 +1,42 @@
+{
+  "project": "Medicinal Plant Leaf Detection + Ayurvedic Recommendation System",
+  "status": "TRAINING_COMPLETE",
+  "best_model": "EfficientNetB0",
+  "best_f1": 0.9381,
+  "best_accuracy": 0.9386,
+  "phases": {
+    "phase_1_model_selection": "COMPLETE - MobileNetV2 + EfficientNetB0",
+    "phase_2_training_setup": "COMPLETE",
+    "phase_3_model_training": "COMPLETE",
+    "phase_4_metrics_collection": "COMPLETE",
+    "phase_5_graph_generation": "COMPLETE",
+    "phase_6_model_comparison": "COMPLETE",
+    "phase_7_data_saved": "COMPLETE",
+    "phase_8_flask_backend": "READY",
+    "phase_9_auto_open": "READY",
+    "phase_10_final_test": "READY"
+  },
+  "model_results": {
+    "MobileNetV2": {
+      "accuracy": 0.9218,
+      "precision": 0.9257,
+      "recall": 0.9218,
+      "f1_score": 0.9198
+    },
+    "EfficientNetB0": {
+      "accuracy": 0.9386,
+      "precision": 0.9414,
+      "recall": 0.9386,
+      "f1_score": 0.9381
+    }
+  },
+  "outputs": {
+    "training_history_mobilenetv2": "training_history_mobilenetv2.json",
+    "training_history_efficientnetb0": "training_history_efficientnetb0.json",
+    "comparison_report": "comparison_report.txt",
+    "best_model": "best_model.keras",
+    "graphs": "outputs/graphs/",
+    "confusion_matrices": "outputs/",
+    "logs": "logs/"
+  }
+}
